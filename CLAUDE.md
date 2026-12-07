@@ -5,12 +5,14 @@ Personal site of Licheng Liu, served at https://lichengliu03.github.io. Plain st
 no Jekyll, no build step, no dependencies. Pushing to `main` publishes the repository to the
 `gh-pages` branch via `.github/workflows/deploy.yml`.
 
-Self-hosted Source Serif 4 and Hanken Grotesk in `assets/fonts/`, the closest open substitutes for
-Anthropic's proprietary faces; the palette follows anthropic.com's design tokens and the site is
-light-only. The only third-party runtime request is the Vercount visitor counter in the footer
-(`https://events.vercount.one/js`). It replaced busuanzi because busuanzi's `site_uv` is not a
-unique-visitor count: it increments on every request. Vercount sets a one-year cookie per browser
-and only counts a visitor once, so "Visitors" (site_uv) and "Page views" (site_pv) are distinct.
+Self-hosted Hanken Grotesk (primary across prose, UI, and figures; strict 400/500/600 weight
+ladder) and Source Serif 4 in `assets/fonts/`. The v2 palette is a crisp white editorial monograph
+(`#FFFFFF` canvas, 4-tier neutral charcoal ink `#1F2328` → `#80868B`, hairline `#E8EAED` dividers,
+restrained academic cobalt `#1A64D6` accent) and the site is light-only. The only third-party
+runtime request is the Vercount visitor counter in the footer (`https://events.vercount.one/js`).
+It replaced busuanzi because busuanzi's `site_uv` is not a unique-visitor count: it increments on
+every request. Vercount sets a one-year cookie per browser and only counts a visitor once, so
+"Visitors" (site_uv) and "Page views" (site_pv) are distinct.
 
 ClustrMaps was removed because the domain is parked: its own authoritative nameservers
 (nsa2.srv53.com, nsa3.srv53.net, nsb2.srv53.net) answer `A clustrmaps.com = 127.0.0.1` with the

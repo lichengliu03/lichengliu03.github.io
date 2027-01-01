@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lichengliu03.github.io/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -22,8 +22,13 @@
   </url>
   <url>
     <loc>https://lichengliu03.github.io/news/</loc>
-    <lastmod>2026-06</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lichengliu03.github.io/news/announcement_9.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://lichengliu03.github.io/news/announcement_7.html</loc>
